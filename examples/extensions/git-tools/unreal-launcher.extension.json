@@ -1,0 +1,36 @@
+{
+  "id": "local.git-tools",
+  "name": "Git Tools",
+  "version": "0.1.0",
+  "publisher": "local",
+  "entry": "host.mjs",
+  "permissions": {
+    "filesystem": ["project"],
+    "process": true,
+    "git": true,
+    "network": false,
+    "env": ["PATH"]
+  },
+  "contributes": {
+    "projectActions": [
+      {
+        "id": "git-status",
+        "title": "Git Status",
+        "command": "git-status",
+        "icon": "git-branch"
+      }
+    ],
+    "projectPanels": [
+      {
+        "id": "git-summary",
+        "title": "Git",
+        "markdown": "Run Git Status from the project toolbar to inspect the working tree."
+      }
+    ],
+    "payloads": []
+  },
+  "compatibility": {
+    "launcher": ">=0.1.0",
+    "unreal": ["5.4", "5.5", "5.6"]
+  }
+}
